@@ -29,7 +29,9 @@ la dernière note dans le menu du lion (« Nouveautés »).
 
 Publier une note :
 
-1. Créer `nouveautes/notes/AAAA-MM-JJ.md` (date de mise en production) :
+1. Créer `nouveautes/notes/AAAA-MM-JJ.md` (date de mise en production), en partant de la
+   note modèle : ton, structure et règles sont décrits dans `nouveautes/MODELE.md`.
+   En résumé :
 
    ```
    ---
