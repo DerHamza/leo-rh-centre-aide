@@ -9,7 +9,7 @@ Centre d'aide de **Leo RH by Neva**, publié via GitHub Pages.
 `index.html` — le centre d'aide complet, en un seul fichier autonome : styles, icônes,
 logo et captures d'écran sont intégrés, aucune dépendance externe.
 
-Il couvre la connexion, l'interface, les rôles et permissions, les sept modules
+Il couvre la connexion, l'interface, l'aide et le chatbot Leo (menu du lion), les rôles et permissions, les sept modules
 (Accueil, Congés, Notes de frais, Documents, Projets, Feuilles de temps, Espace
 Collaborateur), l'administration, puis un récapitulatif des statuts, une FAQ et
 un glossaire.
@@ -17,6 +17,10 @@ un glossaire.
 ## Mettre à jour
 
 Remplacez `index.html` et poussez sur `main` : GitHub Pages se met à jour tout seul.
+
+Les nouveaux articles suivent le même ton pédagogue que les notes de version
+(`nouveautes/MODELE.md`) : pourquoi, comment faire étape par étape, bon à savoir,
+avec une capture d'écran pour chaque écran décrit.
 
 Les captures d'écran proviennent d'un jeu de données de démonstration fictif —
 aucune donnée client n'y figure.
